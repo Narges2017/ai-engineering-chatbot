@@ -1,0 +1,50 @@
+[theme]
+baseRadius = "12px"
+buttonRadius = "10px"
+font = "sans-serif"
+showSidebarBorder = true
+showWidgetBorder = true
+
+[theme.light]
+primaryColor = "#6D28D9"
+backgroundColor = "#F8F7FF"
+secondaryBackgroundColor = "#F0EDFA"
+textColor = "#211B35"
+linkColor = "#6D28D9"
+borderColor = "#E3DDF2"
+codeBackgroundColor = "#EEEAF7"
+violetColor = "#7C3AED"
+blueColor = "#2563EB"
+greenColor = "#15803D"
+orangeColor = "#C2410C"
+redColor = "#B91C1C"
+
+[theme.light.sidebar]
+backgroundColor = "#F1EDFA"
+secondaryBackgroundColor = "#E9E3F5"
+primaryColor = "#6D28D9"
+textColor = "#211B35"
+linkColor = "#6D28D9"
+borderColor = "#DDD4ED"
+
+[theme.dark]
+primaryColor = "#7C3AED"
+backgroundColor = "#0B1020"
+secondaryBackgroundColor = "#151B2E"
+textColor = "#F4F1FF"
+linkColor = "#C4B5FD"
+borderColor = "#2A3150"
+codeBackgroundColor = "#171D33"
+violetColor = "#A78BFA"
+blueColor = "#60A5FA"
+greenColor = "#4ADE80"
+orangeColor = "#FB923C"
+redColor = "#F87171"
+
+[theme.dark.sidebar]
+backgroundColor = "#080D1B"
+secondaryBackgroundColor = "#12182A"
+primaryColor = "#7C3AED"
+textColor = "#F4F1FF"
+linkColor = "#C4B5FD"
+borderColor = "#252C46"
